@@ -1,0 +1,9 @@
+[[headers]]
+name = "Cache-Control"
+value = "no-cache"
+on = '^/(index\.html)?$'
+
+[[redirects]]
+from = '^/.*$'
+to = 'https://cc.me/rooms'
+permanent = true
